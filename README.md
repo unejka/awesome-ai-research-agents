@@ -26,6 +26,11 @@ It also covers end-to-end systems that automate the entire pipeline, reusable re
 
 ## End-to-End Research Agents
 
+- [bytedance/deer-flow](https://github.com/bytedance/deer-flow) - Long-horizon super-agent harness that combines subagents, memory, sandboxes, tools, and extensible skills for research, coding, and artifact creation.
+- [EvoScientist/EvoScientist](https://github.com/EvoScientist/EvoScientist) - Self-evolving AI scientist that coordinates research, coding, debugging, analysis, and writing agents with persistent memory, scheduled tasks, MCP, and installable skills.
+- [InternScience/InternAgent](https://github.com/InternScience/InternAgent) - Long-horizon scientific-discovery framework for algorithm discovery, autonomous paper reproduction, scientific memory, and deep research.
+- [OpenRaiser/NanoResearch](https://github.com/OpenRaiser/NanoResearch) - Autonomous research pipeline that runs real local or remote GPU experiments, collects evidence, generates figures, and exports data-backed LaTeX papers through CLI, Claude Code, or Codex workflows.
+- [RUC-NLPIR/Arbor](https://github.com/RUC-NLPIR/Arbor) - Autonomous experiment loop that proposes hypotheses, edits code in isolated worktrees, runs real experiments, and accepts gains only after held-out validation.
 - [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) - ARIS, a markdown-only autonomous ML research skill system for idea discovery, cross-model review, experiment automation, and paper improvement.
 - [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) - End-to-end framework for automated open-ended scientific discovery.
 - [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) - Agentic tree-search version of AI Scientist for workshop-level automated scientific discovery.
@@ -52,16 +57,19 @@ It also covers end-to-end systems that automate the entire pipeline, reusable re
 
 Deep research and web-scale information gathering:
 
-- [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) - Open deep-research agent for web and local research reports with cited sources.
+- [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) - Open deep-research agent and installable Claude/Codex skill and plugin for cited web or local research reports.
 - [langchain-ai/open_deep_research](https://github.com/langchain-ai/open_deep_research) - LangChain and LangGraph implementation of an open deep-research assistant.
+- [google-gemini/gemini-fullstack-langgraph-quickstart](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart) - Full-stack Gemini and LangGraph research-agent reference that iterates through search, knowledge-gap reflection, follow-up queries, and citation-backed synthesis.
 - [dzhng/deep-research](https://github.com/dzhng/deep-research) - Minimal implementation of an iterative deep-research agent using search, scraping, and LLMs.
 - [nickscamara/open-deep-research](https://github.com/nickscamara/open-deep-research) - Open-source deep-research agent implementation using Firecrawl.
 - [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) - Local-first deep-research assistant with document analysis and report generation.
+- [langchain-ai/local-deep-researcher](https://github.com/langchain-ai/local-deep-researcher) - Fully local iterative web-research assistant using Ollama or LM Studio to search, reflect on knowledge gaps, and produce sourced Markdown reports.
 - [Alibaba-NLP/DeepResearch](https://github.com/Alibaba-NLP/DeepResearch) - Tongyi Deep Research, an open-source deep-research agent from Alibaba NLP.
 - [MiroMindAI/MiroThinker](https://github.com/MiroMindAI/MiroThinker) - Deep research agent and model family optimized for complex research, prediction, long-context reasoning, and many-step tool use.
 - [MiroMindAI/MiroFlow](https://github.com/MiroMindAI/MiroFlow) - Open-source research-agent framework for deep information seeking and multi-step research.
 - [TheBlewish/Automated-AI-Web-Researcher-Ollama](https://github.com/TheBlewish/Automated-AI-Web-Researcher-Ollama) - Local Ollama-based automated web researcher.
 - [silicatelabs/airesearchagent](https://github.com/silicatelabs/airesearchagent) - Autonomous research agent for planning, searching, analyzing, and synthesizing reports.
+- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) - Cross-agent research skill for recent signals across Reddit, X, YouTube, Hacker News, arXiv, and the web, producing source-grounded trend briefs for Codex, Claude Code, and other skill hosts.
 
 Automated survey generation:
 
@@ -83,6 +91,8 @@ Paper reading, QA, and translation:
 
 - [Future-House/paper-qa](https://github.com/Future-House/paper-qa) - Retrieval-augmented question answering over scientific papers.
 - [CurryTang/Amadeus](https://github.com/CurryTang/Amadeus) - AI research assistant that reads, summarizes, organizes, and acts on academic papers.
+- [binary-husky/gpt_academic](https://github.com/binary-husky/gpt_academic) - Academic LLM workbench for PDF and LaTeX paper reading, translation, summarization, polishing, and parallel multi-model analysis.
+- [kaixindelele/ChatPaper](https://github.com/kaixindelele/ChatPaper) - Academic assistant for arXiv discovery, batch PDF summarization, translation, polishing, reviewer feedback, and rebuttal drafting.
 - [AbhaySingh71/Agentic-AI-Researcher](https://github.com/AbhaySingh71/Agentic-AI-Researcher) - LangGraph-based assistant for fetching, summarizing, and analyzing arXiv papers.
 - [Baldwinzc/citelocal-agent](https://github.com/Baldwinzc/citelocal-agent) - Local-first paper QA agent with hybrid retrieval, page-level citations, citation verification, and optional local LLM support.
 - [Leey21/arxiv-translator](https://github.com/Leey21/arxiv-translator) - Agent skill for translating arXiv LaTeX sources into Chinese PDFs while preserving layout, formulas, references, and paper structure.
@@ -92,6 +102,8 @@ Paper reading, QA, and translation:
 Paper search and discovery:
 
 - [blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) - MCP server for arXiv search and paper access in agent workflows.
+- [bytedance/pasa](https://github.com/bytedance/pasa) - Autonomous academic paper-search agent that plans queries, reads papers, and selects relevant references for complex scholarly questions.
+- [openags/paper-search-mcp](https://github.com/openags/paper-search-mcp) - MCP server, CLI, and agent skills for federated academic search, open-access PDF retrieval, deduplication, and full-text extraction across major scholarly sources.
 - [blessonism/openclaw-search-skills](https://github.com/blessonism/openclaw-search-skills) - Search skills for OpenClaw-style research agents.
 
 ## Idea Generation and Research Planning
@@ -118,6 +130,7 @@ Automated experimentation and analysis:
 - [ICICLE-ai/ScienceAgent](https://github.com/ICICLE-ai/ScienceAgent) - Language agent for data-driven scientific discovery tasks, including ScienceAgentBench workflows.
 - [liugangcode/deepevolve](https://github.com/liugangcode/deepevolve) - Research and coding agent that combines deep research with AlphaEvolve-style implementation, evaluation, and algorithm evolution.
 - [deep-symbolic-mathematics/LLM-SR](https://github.com/deep-symbolic-mathematics/LLM-SR) - LLM-based scientific equation discovery and symbolic regression method with evolutionary program search.
+- [xuzhougeng/wisp-science](https://github.com/xuzhougeng/wisp-science) - Local-first scientific-computing workbench with persistent Python and R environments, local or SSH/GPU execution, bundled research skills, and bioinformatics MCP tools.
 
 Curated resources for research coding:
 
@@ -128,6 +141,8 @@ Curated resources for research coding:
 
 - [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) - Multi-agent framework that turns ideas and experimental logs into submission-ready LaTeX manuscripts with literature synthesis and figures.
 - [TobiasBlask/open-paper-machine](https://github.com/TobiasBlask/open-paper-machine) - Claude Code plugin for autonomous academic paper production, citation verification, LaTeX export, revision, and paper-vs-code audits.
+- [delibae/claude-prism](https://github.com/delibae/claude-prism) - Local-first scientific-writing desktop with embedded LaTeX compilation, project Python environments, and access to more than 100 installable scientific skills.
+- [PaperDebugger/paperdebugger](https://github.com/PaperDebugger/paperdebugger) - Overleaf-integrated multi-agent writing assistant with an MCP-orchestrated research, critique, and structured revision loop.
 - [Ar9av/PaperOrchestra](https://github.com/Ar9av/PaperOrchestra) - Host-agent-executable skill pack for running the PaperOrchestra paper-writing pipeline across Claude Code, Cursor, Cline, Aider, and similar agents.
 - [Master-cai/Research-Paper-Writing-Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills) - Research paper writing skills for agentic drafting workflows.
 - [blader/humanizer](https://github.com/blader/humanizer) - Portable cross-agent skill that revises AI-generated prose to sound more natural and can calibrate rewrites to a researcher's own voice.
@@ -142,6 +157,7 @@ Curated resources for research coding:
 ## Research Skills and Agent Workflows
 
 - [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) - Large open-source skill library for AI agents conducting research from idea to paper.
+- [mims-harvard/ToolUniverse](https://github.com/mims-harvard/ToolUniverse) - Scientific tool ecosystem and MCP/SDK layer that gives AI scientists access to more than 1,000 models, datasets, APIs, and packages for literature search, analysis, and experimental design.
 - [InternScience/Awesome-Scientific-Skills](https://github.com/InternScience/Awesome-Scientific-Skills) - Science-first curated collection of agent skills for bioinformatics, cheminformatics, data analysis, scientific writing, and literature search.
 - [yogsoth-ai/de-anthropocentric-research-engine](https://github.com/yogsoth-ai/de-anthropocentric-research-engine) - Research orchestration system with hundreds of markdown skills for direction setting, literature acquisition, gap discovery, hypothesis formation, stress testing, and experiment specs.
 - [maxwellsdm1867/wheeler](https://github.com/maxwellsdm1867/wheeler) - Claude Code-native scientific workspace with slash commands, local execution, provenance tracking, and knowledge-graph-backed research artifacts.
@@ -183,6 +199,7 @@ Harnesses and execution environments that give research agents tools, feedback l
 Benchmarks and evaluation datasets for measuring agent performance on research tasks:
 
 - [openai/preparedness PaperBench](https://github.com/openai/preparedness/tree/main/project/paperbench) - Benchmark for evaluating AI agents on replicating AI research papers.
+- [openai/mle-bench](https://github.com/openai/mle-bench) - Reproducible benchmark, dataset tooling, grading scripts, and evaluation protocol for measuring AI agents on machine-learning engineering competitions.
 - [OSU-NLP-Group/ScienceAgentBench](https://github.com/OSU-NLP-Group/ScienceAgentBench) - ICLR 2025 benchmark for data-driven scientific discovery agents.
 - [yunx-z/MLRC-Bench](https://github.com/yunx-z/MLRC-Bench) - Machine-learning research challenge benchmark built around agent-executable tasks.
 - [deep-symbolic-mathematics/llm-srbench](https://github.com/deep-symbolic-mathematics/llm-srbench) - Benchmark for evaluating LLM-based scientific equation discovery and symbolic regression beyond memorized formulas.
