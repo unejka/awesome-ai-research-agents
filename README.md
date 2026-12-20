@@ -47,6 +47,7 @@ It also covers end-to-end systems that automate the entire pipeline, reusable re
 - [Xiangyue-Zhang/auto-deep-researcher-24x7](https://github.com/Xiangyue-Zhang/auto-deep-researcher-24x7) - Always-on autonomous deep researcher for long-running research tasks.
 - [mshumer/autonomous-researcher](https://github.com/mshumer/autonomous-researcher) - Experimental autonomous researcher for generating and iterating on research outputs.
 - [karpathy/autoresearch](https://github.com/karpathy/autoresearch) - Experimental autonomous research-agent project and conversation starter for agentic research workflows.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Literature Survey and Paper Reading
 
